@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة predikit للغة APL
 
 مكتبة predikit للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `predikit`.
